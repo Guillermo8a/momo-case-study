@@ -11,6 +11,7 @@ A pet-care app for dog and cat owners, in Spanish: health, behavior, food and pl
 **How it works.** Next.js app with Drizzle ORM; static landing page.
 
 **Numbers** (source: tokei and the GitHub API, 1 Dec 2026)
+
 - ~44k lines of code in the app repo
 - 19 pull requests in the research and brand repo
 
