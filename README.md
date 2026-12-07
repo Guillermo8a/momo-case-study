@@ -15,4 +15,6 @@ A pet-care app for dog and cat owners, in Spanish: health, behavior, food and pl
 - ~44k lines of code in the app repo
 - 19 pull requests in the research and brand repo
 
+**How it is built.** Agents on my [agent desk](https://github.com/Guillermo8a/agent-desk-case-study) do the build and the research in their own branches. I make the product and brand calls from my phone, and a veterinarian approves every public post.
+
 **Status.** Landing page live at holamomo.app. The app is in development.
